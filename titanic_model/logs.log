@@ -1,0 +1,547 @@
+2025-08-14 22:36:49,394:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-14 22:36:49,394:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-14 22:36:49,394:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-14 22:36:49,394:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-14 22:36:49,676:INFO:PyCaret ClassificationExperiment
+2025-08-14 22:36:49,676:INFO:Logging name: clf-default-name
+2025-08-14 22:36:49,677:INFO:ML Usecase: MLUsecase.CLASSIFICATION
+2025-08-14 22:36:49,677:INFO:version 3.3.2
+2025-08-14 22:36:49,677:INFO:Initializing setup()
+2025-08-14 22:36:49,677:INFO:self.USI: 859c
+2025-08-14 22:36:49,677:INFO:self._variable_keys: {'y_test', 'idx', 'exp_name_log', 'exp_id', 'y', '_ml_usecase', 'gpu_n_jobs_param', 'logging_param', 'fold_generator', 'target_param', 'X', 'fold_shuffle_param', 'seed', 'X_train', 'log_plots_param', 'X_test', 'memory', 'n_jobs_param', 'fold_groups_param', 'y_train', '_available_plots', 'fix_imbalance', 'html_param', 'data', 'pipeline', 'gpu_param', 'is_multiclass', 'USI'}
+2025-08-14 22:36:49,677:INFO:Checking environment
+2025-08-14 22:36:49,677:INFO:python_version: 3.10.18
+2025-08-14 22:36:49,677:INFO:python_build: ('main', 'Jun  5 2025 13:08:55')
+2025-08-14 22:36:49,677:INFO:machine: AMD64
+2025-08-14 22:36:49,703:INFO:platform: Windows-10-10.0.26200-SP0
+2025-08-14 22:36:49,703:INFO:Memory: svmem(total=51139600384, available=25653510144, percent=49.8, used=25486090240, free=25653510144)
+2025-08-14 22:36:49,704:INFO:Physical Core: 24
+2025-08-14 22:36:49,704:INFO:Logical Core: 32
+2025-08-14 22:36:49,704:INFO:Checking libraries
+2025-08-14 22:36:49,704:INFO:System:
+2025-08-14 22:36:49,704:INFO:    python: 3.10.18 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:08:55) [MSC v.1929 64 bit (AMD64)]
+2025-08-14 22:36:49,704:INFO:executable: D:\interesting_project_in_github\TimeBridge\.conda\python.exe
+2025-08-14 22:36:49,704:INFO:   machine: Windows-10-10.0.26200-SP0
+2025-08-14 22:36:49,704:INFO:PyCaret required dependencies:
+2025-08-14 22:36:49,734:INFO:                 pip: 25.1
+2025-08-14 22:36:49,734:INFO:          setuptools: 78.1.1
+2025-08-14 22:36:49,734:INFO:             pycaret: 3.3.2
+2025-08-14 22:36:49,734:INFO:             IPython: 8.37.0
+2025-08-14 22:36:49,734:INFO:          ipywidgets: 8.1.7
+2025-08-14 22:36:49,734:INFO:                tqdm: 4.67.1
+2025-08-14 22:36:49,734:INFO:               numpy: 1.26.4
+2025-08-14 22:36:49,734:INFO:              pandas: 1.5.3
+2025-08-14 22:36:49,734:INFO:              jinja2: 3.1.6
+2025-08-14 22:36:49,734:INFO:               scipy: 1.11.4
+2025-08-14 22:36:49,734:INFO:              joblib: 1.3.2
+2025-08-14 22:36:49,734:INFO:             sklearn: 1.4.2
+2025-08-14 22:36:49,734:INFO:                pyod: 2.0.5
+2025-08-14 22:36:49,734:INFO:            imblearn: 0.13.0
+2025-08-14 22:36:49,734:INFO:   category_encoders: 2.7.0
+2025-08-14 22:36:49,734:INFO:            lightgbm: 4.6.0
+2025-08-14 22:36:49,734:INFO:               numba: 0.61.2
+2025-08-14 22:36:49,734:INFO:            requests: 2.32.4
+2025-08-14 22:36:49,734:INFO:          matplotlib: 3.7.0
+2025-08-14 22:36:49,734:INFO:          scikitplot: 0.3.7
+2025-08-14 22:36:49,734:INFO:         yellowbrick: 1.5
+2025-08-14 22:36:49,734:INFO:              plotly: 5.24.1
+2025-08-14 22:36:49,734:INFO:    plotly-resampler: Not installed
+2025-08-14 22:36:49,734:INFO:             kaleido: 1.0.0
+2025-08-14 22:36:49,734:INFO:           schemdraw: 0.15
+2025-08-14 22:36:49,734:INFO:         statsmodels: 0.14.5
+2025-08-14 22:36:49,734:INFO:              sktime: 0.26.0
+2025-08-14 22:36:49,734:INFO:               tbats: 1.1.3
+2025-08-14 22:36:49,734:INFO:            pmdarima: 2.0.4
+2025-08-14 22:36:49,734:INFO:              psutil: 7.0.0
+2025-08-14 22:36:49,734:INFO:          markupsafe: 3.0.2
+2025-08-14 22:36:49,734:INFO:             pickle5: Not installed
+2025-08-14 22:36:49,734:INFO:         cloudpickle: 3.1.1
+2025-08-14 22:36:49,735:INFO:         deprecation: 2.1.0
+2025-08-14 22:36:49,735:INFO:              xxhash: 3.5.0
+2025-08-14 22:36:49,735:INFO:           wurlitzer: Not installed
+2025-08-14 22:36:49,735:INFO:PyCaret optional dependencies:
+2025-08-14 22:36:49,763:INFO:                shap: Not installed
+2025-08-14 22:36:49,764:INFO:           interpret: Not installed
+2025-08-14 22:36:49,764:INFO:                umap: Not installed
+2025-08-14 22:36:49,764:INFO:     ydata_profiling: Not installed
+2025-08-14 22:36:49,764:INFO:  explainerdashboard: Not installed
+2025-08-14 22:36:49,764:INFO:             autoviz: Not installed
+2025-08-14 22:36:49,764:INFO:           fairlearn: Not installed
+2025-08-14 22:36:49,764:INFO:          deepchecks: Not installed
+2025-08-14 22:36:49,764:INFO:             xgboost: 3.0.4
+2025-08-14 22:36:49,764:INFO:            catboost: 1.2.8
+2025-08-14 22:36:49,764:INFO:              kmodes: 0.12.2
+2025-08-14 22:36:49,764:INFO:             mlxtend: 0.23.4
+2025-08-14 22:36:49,764:INFO:       statsforecast: 1.5.0
+2025-08-14 22:36:49,764:INFO:        tune_sklearn: Not installed
+2025-08-14 22:36:49,764:INFO:                 ray: Not installed
+2025-08-14 22:36:49,764:INFO:            hyperopt: Not installed
+2025-08-14 22:36:49,764:INFO:              optuna: Not installed
+2025-08-14 22:36:49,764:INFO:               skopt: Not installed
+2025-08-14 22:36:49,764:INFO:              mlflow: Not installed
+2025-08-14 22:36:49,764:INFO:              gradio: Not installed
+2025-08-14 22:36:49,764:INFO:             fastapi: Not installed
+2025-08-14 22:36:49,764:INFO:             uvicorn: Not installed
+2025-08-14 22:36:49,764:INFO:              m2cgen: Not installed
+2025-08-14 22:36:49,764:INFO:           evidently: Not installed
+2025-08-14 22:36:49,764:INFO:               fugue: 0.9.1
+2025-08-14 22:36:49,764:INFO:           streamlit: Not installed
+2025-08-14 22:36:49,764:INFO:             prophet: Not installed
+2025-08-14 22:36:49,764:INFO:None
+2025-08-14 22:36:49,764:INFO:Set up data.
+2025-08-14 22:36:49,768:INFO:Set up folding strategy.
+2025-08-14 22:36:49,768:INFO:Set up train/test split.
+2025-08-14 22:36:49,771:INFO:Set up index.
+2025-08-14 22:36:49,771:INFO:Assigning column types.
+2025-08-14 22:36:49,773:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2025-08-14 22:36:49,797:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-08-14 22:36:49,799:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-14 22:36:49,819:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:36:49,821:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:36:49,874:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-08-14 22:36:49,875:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-14 22:36:49,890:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:36:49,892:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:36:49,893:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2025-08-14 22:36:49,920:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-14 22:36:49,935:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:36:49,936:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:36:49,967:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-14 22:36:49,982:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:36:49,983:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:36:49,984:INFO:Engine successfully changes for model 'rbfsvm' to 'sklearn'.
+2025-08-14 22:36:50,028:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:36:50,030:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:36:50,069:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:36:50,071:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:36:50,072:INFO:Preparing preprocessing pipeline...
+2025-08-14 22:36:50,073:INFO:Set up simple imputation.
+2025-08-14 22:36:50,120:INFO:Set up encoding of ordinal features.
+2025-08-14 22:36:50,122:INFO:Set up encoding of categorical features.
+2025-08-14 22:36:50,220:INFO:Finished creating preprocessing pipeline.
+2025-08-14 22:36:50,235:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\peng2\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(exclude=None, include=['SibSp', 'Parch'],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='mean'))),
+                ('categorical_imputer',
+                 TransformerWrapper(exclude=...
+                                                              handle_missing='return_nan',
+                                                              handle_unknown='value',
+                                                              return_df=True,
+                                                              use_cat_names=True,
+                                                              verbose=0))),
+                ('rest_encoding',
+                 TransformerWrapper(exclude=None, include=['Lname'],
+                                    transformer=TargetEncoder(cols=['Lname'],
+                                                              drop_invariant=False,
+                                                              handle_missing='return_nan',
+                                                              handle_unknown='value',
+                                                              hierarchy=None,
+                                                              min_samples_leaf=20,
+                                                              return_df=True,
+                                                              smoothing=10,
+                                                              verbose=0)))],
+         verbose=False)
+2025-08-14 22:36:50,235:INFO:Creating final display dataframe.
+2025-08-14 22:36:50,502:INFO:Setup _display_container:                     Description             Value
+0                    Session id              3663
+1                        Target          Survived
+2                   Target type            Binary
+3           Original data shape         (712, 10)
+4        Transformed data shape         (712, 53)
+5   Transformed train set shape         (498, 53)
+6    Transformed test set shape         (214, 53)
+7              Numeric features                 2
+8          Categorical features                 7
+9                    Preprocess              True
+10              Imputation type            simple
+11           Numeric imputation              mean
+12       Categorical imputation              mode
+13     Maximum one-hot encoding                25
+14              Encoding method              None
+15               Fold Generator   StratifiedKFold
+16                  Fold Number                10
+17                     CPU Jobs                -1
+18                      Use GPU             False
+19               Log Experiment             False
+20              Experiment Name  clf-default-name
+21                          USI              859c
+2025-08-14 22:36:50,543:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:36:50,545:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:36:50,585:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:36:50,586:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:36:50,587:INFO:setup() successfully completed in 0.91s...............
+2025-08-14 22:38:20,664:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-14 22:38:20,664:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-14 22:38:20,664:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-14 22:38:20,664:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-14 22:38:20,939:INFO:PyCaret ClassificationExperiment
+2025-08-14 22:38:20,939:INFO:Logging name: clf-default-name
+2025-08-14 22:38:20,939:INFO:ML Usecase: MLUsecase.CLASSIFICATION
+2025-08-14 22:38:20,939:INFO:version 3.3.2
+2025-08-14 22:38:20,939:INFO:Initializing setup()
+2025-08-14 22:38:20,939:INFO:self.USI: 0c75
+2025-08-14 22:38:20,939:INFO:self._variable_keys: {'USI', 'memory', 'pipeline', 'data', 'logging_param', 'fix_imbalance', 'exp_id', 'target_param', 'idx', 'fold_groups_param', 'y', '_ml_usecase', 'is_multiclass', 'gpu_param', 'X_test', 'gpu_n_jobs_param', 'fold_shuffle_param', 'log_plots_param', 'exp_name_log', 'X', 'n_jobs_param', 'seed', 'fold_generator', 'y_train', 'html_param', 'y_test', '_available_plots', 'X_train'}
+2025-08-14 22:38:20,939:INFO:Checking environment
+2025-08-14 22:38:20,939:INFO:python_version: 3.10.18
+2025-08-14 22:38:20,939:INFO:python_build: ('main', 'Jun  5 2025 13:08:55')
+2025-08-14 22:38:20,939:INFO:machine: AMD64
+2025-08-14 22:38:20,977:INFO:platform: Windows-10-10.0.26200-SP0
+2025-08-14 22:38:20,977:INFO:Memory: svmem(total=51139600384, available=25575706624, percent=50.0, used=25563893760, free=25575706624)
+2025-08-14 22:38:20,977:INFO:Physical Core: 24
+2025-08-14 22:38:20,977:INFO:Logical Core: 32
+2025-08-14 22:38:20,977:INFO:Checking libraries
+2025-08-14 22:38:20,977:INFO:System:
+2025-08-14 22:38:20,977:INFO:    python: 3.10.18 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:08:55) [MSC v.1929 64 bit (AMD64)]
+2025-08-14 22:38:20,977:INFO:executable: D:\interesting_project_in_github\TimeBridge\.conda\python.exe
+2025-08-14 22:38:20,977:INFO:   machine: Windows-10-10.0.26200-SP0
+2025-08-14 22:38:20,977:INFO:PyCaret required dependencies:
+2025-08-14 22:38:21,009:INFO:                 pip: 25.1
+2025-08-14 22:38:21,009:INFO:          setuptools: 78.1.1
+2025-08-14 22:38:21,009:INFO:             pycaret: 3.3.2
+2025-08-14 22:38:21,009:INFO:             IPython: 8.37.0
+2025-08-14 22:38:21,009:INFO:          ipywidgets: 8.1.7
+2025-08-14 22:38:21,009:INFO:                tqdm: 4.67.1
+2025-08-14 22:38:21,009:INFO:               numpy: 1.26.4
+2025-08-14 22:38:21,009:INFO:              pandas: 1.5.3
+2025-08-14 22:38:21,009:INFO:              jinja2: 3.1.6
+2025-08-14 22:38:21,009:INFO:               scipy: 1.11.4
+2025-08-14 22:38:21,009:INFO:              joblib: 1.3.2
+2025-08-14 22:38:21,009:INFO:             sklearn: 1.4.2
+2025-08-14 22:38:21,009:INFO:                pyod: 2.0.5
+2025-08-14 22:38:21,009:INFO:            imblearn: 0.13.0
+2025-08-14 22:38:21,009:INFO:   category_encoders: 2.7.0
+2025-08-14 22:38:21,009:INFO:            lightgbm: 4.6.0
+2025-08-14 22:38:21,009:INFO:               numba: 0.61.2
+2025-08-14 22:38:21,009:INFO:            requests: 2.32.4
+2025-08-14 22:38:21,009:INFO:          matplotlib: 3.7.0
+2025-08-14 22:38:21,009:INFO:          scikitplot: 0.3.7
+2025-08-14 22:38:21,009:INFO:         yellowbrick: 1.5
+2025-08-14 22:38:21,010:INFO:              plotly: 5.24.1
+2025-08-14 22:38:21,010:INFO:    plotly-resampler: Not installed
+2025-08-14 22:38:21,010:INFO:             kaleido: 1.0.0
+2025-08-14 22:38:21,010:INFO:           schemdraw: 0.15
+2025-08-14 22:38:21,010:INFO:         statsmodels: 0.14.5
+2025-08-14 22:38:21,010:INFO:              sktime: 0.26.0
+2025-08-14 22:38:21,010:INFO:               tbats: 1.1.3
+2025-08-14 22:38:21,010:INFO:            pmdarima: 2.0.4
+2025-08-14 22:38:21,010:INFO:              psutil: 7.0.0
+2025-08-14 22:38:21,010:INFO:          markupsafe: 3.0.2
+2025-08-14 22:38:21,010:INFO:             pickle5: Not installed
+2025-08-14 22:38:21,010:INFO:         cloudpickle: 3.1.1
+2025-08-14 22:38:21,010:INFO:         deprecation: 2.1.0
+2025-08-14 22:38:21,010:INFO:              xxhash: 3.5.0
+2025-08-14 22:38:21,010:INFO:           wurlitzer: Not installed
+2025-08-14 22:38:21,010:INFO:PyCaret optional dependencies:
+2025-08-14 22:38:21,035:INFO:                shap: Not installed
+2025-08-14 22:38:21,035:INFO:           interpret: Not installed
+2025-08-14 22:38:21,035:INFO:                umap: Not installed
+2025-08-14 22:38:21,035:INFO:     ydata_profiling: Not installed
+2025-08-14 22:38:21,035:INFO:  explainerdashboard: Not installed
+2025-08-14 22:38:21,035:INFO:             autoviz: Not installed
+2025-08-14 22:38:21,035:INFO:           fairlearn: Not installed
+2025-08-14 22:38:21,035:INFO:          deepchecks: Not installed
+2025-08-14 22:38:21,035:INFO:             xgboost: 3.0.4
+2025-08-14 22:38:21,035:INFO:            catboost: 1.2.8
+2025-08-14 22:38:21,035:INFO:              kmodes: 0.12.2
+2025-08-14 22:38:21,035:INFO:             mlxtend: 0.23.4
+2025-08-14 22:38:21,035:INFO:       statsforecast: 1.5.0
+2025-08-14 22:38:21,035:INFO:        tune_sklearn: Not installed
+2025-08-14 22:38:21,035:INFO:                 ray: Not installed
+2025-08-14 22:38:21,035:INFO:            hyperopt: Not installed
+2025-08-14 22:38:21,035:INFO:              optuna: Not installed
+2025-08-14 22:38:21,035:INFO:               skopt: Not installed
+2025-08-14 22:38:21,035:INFO:              mlflow: Not installed
+2025-08-14 22:38:21,035:INFO:              gradio: Not installed
+2025-08-14 22:38:21,035:INFO:             fastapi: Not installed
+2025-08-14 22:38:21,035:INFO:             uvicorn: Not installed
+2025-08-14 22:38:21,035:INFO:              m2cgen: Not installed
+2025-08-14 22:38:21,035:INFO:           evidently: Not installed
+2025-08-14 22:38:21,035:INFO:               fugue: 0.9.1
+2025-08-14 22:38:21,035:INFO:           streamlit: Not installed
+2025-08-14 22:38:21,035:INFO:             prophet: Not installed
+2025-08-14 22:38:21,035:INFO:None
+2025-08-14 22:38:21,035:INFO:Set up data.
+2025-08-14 22:38:21,040:INFO:Set up folding strategy.
+2025-08-14 22:38:21,040:INFO:Set up train/test split.
+2025-08-14 22:38:21,043:INFO:Set up index.
+2025-08-14 22:38:21,043:INFO:Assigning column types.
+2025-08-14 22:38:21,044:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2025-08-14 22:38:21,069:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-08-14 22:38:21,072:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-14 22:38:21,091:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:38:21,092:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:38:21,133:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-08-14 22:38:21,133:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-14 22:38:21,148:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:38:21,150:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:38:21,150:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2025-08-14 22:38:21,173:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-14 22:38:21,187:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:38:21,189:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:38:21,211:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-14 22:38:21,225:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:38:21,226:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:38:21,227:INFO:Engine successfully changes for model 'rbfsvm' to 'sklearn'.
+2025-08-14 22:38:21,272:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:38:21,273:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:38:21,316:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:38:21,318:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:38:21,320:INFO:Preparing preprocessing pipeline...
+2025-08-14 22:38:21,320:INFO:Set up simple imputation.
+2025-08-14 22:38:21,372:INFO:Set up encoding of ordinal features.
+2025-08-14 22:38:21,373:INFO:Set up encoding of categorical features.
+2025-08-14 22:38:21,481:INFO:Finished creating preprocessing pipeline.
+2025-08-14 22:38:21,497:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\peng2\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(exclude=None, include=['SibSp', 'Parch'],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='mean'))),
+                ('categorical_imputer',
+                 TransformerWrapper(exclude=...
+                                                              handle_missing='return_nan',
+                                                              handle_unknown='value',
+                                                              return_df=True,
+                                                              use_cat_names=True,
+                                                              verbose=0))),
+                ('rest_encoding',
+                 TransformerWrapper(exclude=None, include=['Lname'],
+                                    transformer=TargetEncoder(cols=['Lname'],
+                                                              drop_invariant=False,
+                                                              handle_missing='return_nan',
+                                                              handle_unknown='value',
+                                                              hierarchy=None,
+                                                              min_samples_leaf=20,
+                                                              return_df=True,
+                                                              smoothing=10,
+                                                              verbose=0)))],
+         verbose=False)
+2025-08-14 22:38:21,497:INFO:Creating final display dataframe.
+2025-08-14 22:38:21,760:INFO:Setup _display_container:                     Description             Value
+0                    Session id              3863
+1                        Target          Survived
+2                   Target type            Binary
+3           Original data shape         (712, 10)
+4        Transformed data shape         (712, 52)
+5   Transformed train set shape         (498, 52)
+6    Transformed test set shape         (214, 52)
+7              Numeric features                 2
+8          Categorical features                 7
+9                    Preprocess              True
+10              Imputation type            simple
+11           Numeric imputation              mean
+12       Categorical imputation              mode
+13     Maximum one-hot encoding                25
+14              Encoding method              None
+15               Fold Generator   StratifiedKFold
+16                  Fold Number                10
+17                     CPU Jobs                -1
+18                      Use GPU             False
+19               Log Experiment             False
+20              Experiment Name  clf-default-name
+21                          USI              0c75
+2025-08-14 22:38:21,804:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:38:21,806:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:38:21,848:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:38:21,850:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:38:21,851:INFO:setup() successfully completed in 0.91s...............
+2025-08-14 22:43:40,073:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-14 22:43:40,073:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-14 22:43:40,073:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-14 22:43:40,073:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-14 22:43:40,341:INFO:PyCaret ClassificationExperiment
+2025-08-14 22:43:40,341:INFO:Logging name: clf-default-name
+2025-08-14 22:43:40,342:INFO:ML Usecase: MLUsecase.CLASSIFICATION
+2025-08-14 22:43:40,342:INFO:version 3.3.2
+2025-08-14 22:43:40,342:INFO:Initializing setup()
+2025-08-14 22:43:40,342:INFO:self.USI: 1729
+2025-08-14 22:43:40,342:INFO:self._variable_keys: {'gpu_param', 'idx', 'log_plots_param', 'y_train', 'html_param', 'fold_groups_param', 'fold_generator', 'exp_id', 'logging_param', 'X_train', 'target_param', '_ml_usecase', 'is_multiclass', 'gpu_n_jobs_param', 'X_test', 'fix_imbalance', 'n_jobs_param', 'X', 'y_test', 'fold_shuffle_param', 'pipeline', 'data', 'y', 'USI', 'seed', 'memory', '_available_plots', 'exp_name_log'}
+2025-08-14 22:43:40,342:INFO:Checking environment
+2025-08-14 22:43:40,342:INFO:python_version: 3.10.18
+2025-08-14 22:43:40,342:INFO:python_build: ('main', 'Jun  5 2025 13:08:55')
+2025-08-14 22:43:40,342:INFO:machine: AMD64
+2025-08-14 22:43:40,358:INFO:platform: Windows-10-10.0.26200-SP0
+2025-08-14 22:43:40,358:INFO:Memory: svmem(total=51139600384, available=27671146496, percent=45.9, used=23468453888, free=27671146496)
+2025-08-14 22:43:40,358:INFO:Physical Core: 24
+2025-08-14 22:43:40,358:INFO:Logical Core: 32
+2025-08-14 22:43:40,358:INFO:Checking libraries
+2025-08-14 22:43:40,358:INFO:System:
+2025-08-14 22:43:40,358:INFO:    python: 3.10.18 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:08:55) [MSC v.1929 64 bit (AMD64)]
+2025-08-14 22:43:40,358:INFO:executable: D:\interesting_project_in_github\TimeBridge\.conda\python.exe
+2025-08-14 22:43:40,358:INFO:   machine: Windows-10-10.0.26200-SP0
+2025-08-14 22:43:40,358:INFO:PyCaret required dependencies:
+2025-08-14 22:43:40,388:INFO:                 pip: 25.1
+2025-08-14 22:43:40,388:INFO:          setuptools: 78.1.1
+2025-08-14 22:43:40,388:INFO:             pycaret: 3.3.2
+2025-08-14 22:43:40,388:INFO:             IPython: 8.37.0
+2025-08-14 22:43:40,388:INFO:          ipywidgets: 8.1.7
+2025-08-14 22:43:40,388:INFO:                tqdm: 4.67.1
+2025-08-14 22:43:40,388:INFO:               numpy: 1.26.4
+2025-08-14 22:43:40,388:INFO:              pandas: 1.5.3
+2025-08-14 22:43:40,388:INFO:              jinja2: 3.1.6
+2025-08-14 22:43:40,388:INFO:               scipy: 1.11.4
+2025-08-14 22:43:40,388:INFO:              joblib: 1.3.2
+2025-08-14 22:43:40,388:INFO:             sklearn: 1.4.2
+2025-08-14 22:43:40,389:INFO:                pyod: 2.0.5
+2025-08-14 22:43:40,389:INFO:            imblearn: 0.13.0
+2025-08-14 22:43:40,389:INFO:   category_encoders: 2.7.0
+2025-08-14 22:43:40,389:INFO:            lightgbm: 4.6.0
+2025-08-14 22:43:40,389:INFO:               numba: 0.61.2
+2025-08-14 22:43:40,389:INFO:            requests: 2.32.4
+2025-08-14 22:43:40,389:INFO:          matplotlib: 3.7.0
+2025-08-14 22:43:40,389:INFO:          scikitplot: 0.3.7
+2025-08-14 22:43:40,389:INFO:         yellowbrick: 1.5
+2025-08-14 22:43:40,389:INFO:              plotly: 5.24.1
+2025-08-14 22:43:40,389:INFO:    plotly-resampler: Not installed
+2025-08-14 22:43:40,389:INFO:             kaleido: 1.0.0
+2025-08-14 22:43:40,389:INFO:           schemdraw: 0.15
+2025-08-14 22:43:40,389:INFO:         statsmodels: 0.14.5
+2025-08-14 22:43:40,389:INFO:              sktime: 0.26.0
+2025-08-14 22:43:40,389:INFO:               tbats: 1.1.3
+2025-08-14 22:43:40,389:INFO:            pmdarima: 2.0.4
+2025-08-14 22:43:40,389:INFO:              psutil: 7.0.0
+2025-08-14 22:43:40,389:INFO:          markupsafe: 3.0.2
+2025-08-14 22:43:40,389:INFO:             pickle5: Not installed
+2025-08-14 22:43:40,389:INFO:         cloudpickle: 3.1.1
+2025-08-14 22:43:40,389:INFO:         deprecation: 2.1.0
+2025-08-14 22:43:40,389:INFO:              xxhash: 3.5.0
+2025-08-14 22:43:40,389:INFO:           wurlitzer: Not installed
+2025-08-14 22:43:40,389:INFO:PyCaret optional dependencies:
+2025-08-14 22:43:40,418:INFO:                shap: Not installed
+2025-08-14 22:43:40,418:INFO:           interpret: Not installed
+2025-08-14 22:43:40,418:INFO:                umap: Not installed
+2025-08-14 22:43:40,418:INFO:     ydata_profiling: Not installed
+2025-08-14 22:43:40,418:INFO:  explainerdashboard: Not installed
+2025-08-14 22:43:40,418:INFO:             autoviz: Not installed
+2025-08-14 22:43:40,418:INFO:           fairlearn: Not installed
+2025-08-14 22:43:40,418:INFO:          deepchecks: Not installed
+2025-08-14 22:43:40,418:INFO:             xgboost: 3.0.4
+2025-08-14 22:43:40,418:INFO:            catboost: 1.2.8
+2025-08-14 22:43:40,418:INFO:              kmodes: 0.12.2
+2025-08-14 22:43:40,418:INFO:             mlxtend: 0.23.4
+2025-08-14 22:43:40,418:INFO:       statsforecast: 1.5.0
+2025-08-14 22:43:40,418:INFO:        tune_sklearn: Not installed
+2025-08-14 22:43:40,418:INFO:                 ray: Not installed
+2025-08-14 22:43:40,418:INFO:            hyperopt: Not installed
+2025-08-14 22:43:40,418:INFO:              optuna: Not installed
+2025-08-14 22:43:40,418:INFO:               skopt: Not installed
+2025-08-14 22:43:40,418:INFO:              mlflow: Not installed
+2025-08-14 22:43:40,418:INFO:              gradio: Not installed
+2025-08-14 22:43:40,418:INFO:             fastapi: Not installed
+2025-08-14 22:43:40,418:INFO:             uvicorn: Not installed
+2025-08-14 22:43:40,418:INFO:              m2cgen: Not installed
+2025-08-14 22:43:40,418:INFO:           evidently: Not installed
+2025-08-14 22:43:40,418:INFO:               fugue: 0.9.1
+2025-08-14 22:43:40,418:INFO:           streamlit: Not installed
+2025-08-14 22:43:40,418:INFO:             prophet: Not installed
+2025-08-14 22:43:40,418:INFO:None
+2025-08-14 22:43:40,418:INFO:Set up data.
+2025-08-14 22:43:40,423:INFO:Set up folding strategy.
+2025-08-14 22:43:40,423:INFO:Set up train/test split.
+2025-08-14 22:43:40,426:INFO:Set up index.
+2025-08-14 22:43:40,426:INFO:Assigning column types.
+2025-08-14 22:43:40,428:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2025-08-14 22:43:40,450:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-08-14 22:43:40,452:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-14 22:43:40,471:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:43:40,472:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:43:40,511:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-08-14 22:43:40,512:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-14 22:43:40,525:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:43:40,527:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:43:40,527:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2025-08-14 22:43:40,549:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-14 22:43:40,568:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:43:40,570:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:43:40,593:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-14 22:43:40,609:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:43:40,610:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:43:40,610:INFO:Engine successfully changes for model 'rbfsvm' to 'sklearn'.
+2025-08-14 22:43:40,648:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:43:40,649:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:43:40,699:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:43:40,701:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:43:40,703:INFO:Preparing preprocessing pipeline...
+2025-08-14 22:43:40,704:INFO:Set up simple imputation.
+2025-08-14 22:43:40,745:INFO:Set up encoding of ordinal features.
+2025-08-14 22:43:40,746:INFO:Set up encoding of categorical features.
+2025-08-14 22:43:40,832:INFO:Finished creating preprocessing pipeline.
+2025-08-14 22:43:40,844:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\peng2\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(exclude=None, include=['SibSp', 'Parch'],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='mean'))),
+                ('categorical_imputer',
+                 TransformerWrapper(exclude=...
+                                                              handle_unknown='value',
+                                                              return_df=True,
+                                                              use_cat_names=True,
+                                                              verbose=0))),
+                ('rest_encoding',
+                 TransformerWrapper(exclude=None,
+                                    include=['Lname', 'NamePrefix'],
+                                    transformer=TargetEncoder(cols=['Lname',
+                                                                    'NamePrefix'],
+                                                              drop_invariant=False,
+                                                              handle_missing='return_nan',
+                                                              handle_unknown='value',
+                                                              hierarchy=None,
+                                                              min_samples_leaf=20,
+                                                              return_df=True,
+                                                              smoothing=10,
+                                                              verbose=0)))],
+         verbose=False)
+2025-08-14 22:43:40,844:INFO:Creating final display dataframe.
+2025-08-14 22:43:41,081:INFO:Setup _display_container:                     Description             Value
+0                    Session id              6337
+1                        Target          Survived
+2                   Target type            Binary
+3           Original data shape         (712, 10)
+4        Transformed data shape         (712, 31)
+5   Transformed train set shape         (498, 31)
+6    Transformed test set shape         (214, 31)
+7              Numeric features                 2
+8          Categorical features                 7
+9                    Preprocess              True
+10              Imputation type            simple
+11           Numeric imputation              mean
+12       Categorical imputation              mode
+13     Maximum one-hot encoding                25
+14              Encoding method              None
+15               Fold Generator   StratifiedKFold
+16                  Fold Number                10
+17                     CPU Jobs                -1
+18                      Use GPU             False
+19               Log Experiment             False
+20              Experiment Name  clf-default-name
+21                          USI              1729
+2025-08-14 22:43:41,122:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:43:41,124:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:43:41,167:INFO:Soft dependency imported: xgboost: 3.0.4
+2025-08-14 22:43:41,168:INFO:Soft dependency imported: catboost: 1.2.8
+2025-08-14 22:43:41,169:INFO:setup() successfully completed in 0.83s...............
